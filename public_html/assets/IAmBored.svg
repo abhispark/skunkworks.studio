@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 298.86 82.08">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-2 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        letter-spacing: 0em;
+      }
+
+      .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        font-family: Fraunces-SemiBoldItalic, Fraunces;
+        font-size: 38.54px;
+        font-style: italic;
+        font-variation-settings: 'opsz' 9, 'wght' 600, 'SOFT' 0, 'WONK' 1;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+  <path class="cls-4" d="M285.12,2.5H2.5v65.84l12.85,11.24h281.01V15.35l-11.24-12.85ZM4.11,4.11h279.41v62.63H4.11V4.11Z"/>
+  <text class="cls-5" transform="translate(47.7 46.03)"><tspan x="0" y="0">I </tspan><tspan class="cls-3" x="23.14" y="0">a</tspan><tspan x="45.17" y="0">m b</tspan><tspan class="cls-2" x="109.35" y="0">o</tspan><tspan class="cls-1" x="130.39" y="0">r</tspan><tspan x="149.24" y="0">ed</tspan></text>
+</svg>
